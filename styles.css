@@ -1,0 +1,24 @@
+/* Hide Shorts elements with CSS for instant blocking */
+
+/* Shorts shelf on homepage */
+ytd-reel-shelf-renderer,
+ytd-reel-video-renderer,
+yt-shorts-lockup-view-model {
+  display: none !important;
+}
+
+/* Shorts tab in sidebar */
+ytd-guide-entry-renderer a[title="Shorts"],
+ytd-mini-guide-entry-renderer a[title="Shorts"] {
+  display: none !important;
+}
+
+/* Rich sections that often contain Shorts */
+ytd-rich-section-renderer:has(ytd-reel-shelf-renderer) {
+  display: none !important;
+}
+
+/* Shorts button in navigation */
+[aria-label="Shorts"] {
+  display: none !important;
+}
